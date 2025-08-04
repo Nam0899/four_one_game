@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545831229128",
+    "project_id": "namnd-3afc3",
+    "storage_bucket": "namnd-3afc3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545831229128:android:c21571869983b7c8f0b7fd",
+        "android_client_info": {
+          "package_name": "com.namnd.four_one_game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCtEkzP55gESKlnBNrhzWUT0x-odhAer0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
